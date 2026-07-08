@@ -1,0 +1,23 @@
+
+> cisco-support-agent@0.1.0 dev
+> node --use-system-ca ./node_modules/next/dist/bin/next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 4.2s
+ ○ Compiling /login ...
+ ✓ Compiled /login in 5.5s (622 modules)
+ GET /login 200 in 5918ms
+ GET /login 200 in 38ms
+ ✓ Compiled /register in 410ms (628 modules)
+ GET /register 200 in 482ms
+ GET /register 200 in 574ms
+ GET /login 200 in 123ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1145ms (642 modules)
+ ✓ Compiled /historial in 432ms (634 modules)
+ ✓ Compiled /favoritos in 444ms (640 modules)
+ ✓ Compiled /comandos in 374ms (646 modules)
